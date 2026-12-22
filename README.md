@@ -1,3 +1,11 @@
+# Haskell REST API with JWT
+
+This project explores how a Haskell web service handles authentication, from hashing passwords to issuing and checking JSON Web Tokens.
+
+Start with the application entry point, then compare the routing, authentication and token modules. The notes below cover the Haskell toolchain.
+
+---
+
 # Haskell
 
 ## GHCup
